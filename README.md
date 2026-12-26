@@ -18,7 +18,7 @@
 
 - 🎓 Currently pursuing a **Bachelor of Technology (B.Tech)** at **Malla Reddy Vishwavidyapeeth**
 - 💻 Actively practicing **problem-solving & competitive programming** while exploring modern development workflows
-- 🏆 Participated in **HackWithHyderabad 3.0** (Team ALPHA) and competing in **TCS CodeVita Season 14** & **GeeksforGeeks**
+- 🏆 Registered for **HackWithHyderabad 3.0** (Team STARK), **TCS CodeVita Season 14**, and **GeeksforGeeks**
 - 🤖 Heavy user of **AI tools & workflows** for ideation, prototyping, image/video generation, and automation
 - 🎬 Beyond code, I produce **short-form 9:16 vertical videos, comedy skits, and brand campaigns** combining self-shot footage with AI-generated sets and 4K editing
 
@@ -46,45 +46,4 @@
 
 <br />
 
-**Creative & Media Production**
-<br />
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![BandLab](https://img.shields.io/badge/BandLab-FF3A3A?style=for-the-badge&logo=soundcloud&logoColor=white)
-![4K Video](https://img.shields.io/badge/4K%20Video%20Production-0D1117?style=for-the-badge&logo=youtube&logoColor=FF0000)
-
-</div>
-
----
-
-### 🏆 Highlights & Milestones
-
-| Year | Milestone | Details |
-| :--- | :--- | :--- |
-| **2026** | **TCS CodeVita Season 14** | Registered competitive coding participant |
-| **2026** | **HackWithHyderabad 3.0** | Built & submitted a team project (Team ALPHA) |
-| **2026** | **SWAYAM-NPTEL Certifications** | Completed *Soft Skill Development*, *Employment Communication*, and *Technical Communication for Engineers* |
-| **2025** | **MRTC NSS Volunteer** | Active community & campus volunteer |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=ganeshlattupally-cmd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshlattupally-cmd&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com/?user=ganeshlattupally-cmd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-### 💡 Current Focus
-
-```text
-🔭 Learning      : Data Structures, Algorithms & AI-assisted development
-⚡ Experimenting : Video upscaling, virtual AI sets & automated workflows
-🎯 Goal          : Build impactful projects & sharpen competitive coding skills
+**Creative & Media
